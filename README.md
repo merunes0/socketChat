@@ -4,7 +4,6 @@
 Tutorial by **Nam Ha Minh** (codejava.net, 2019)  
 [How to Create a Chat Console Application in Java using Socket](https://www.codejava.net/java-se/networking/how-to-create-a-chat-console-application-in-java-using-socket)
 
-## Tech Stack
 - Java 17+
 - Gradle
 - PostgreSQL
