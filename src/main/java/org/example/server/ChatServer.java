@@ -15,7 +15,6 @@ import java.util.concurrent.atomic.AtomicInteger;
 public class ChatServer {
 
 
-    //TODO LOGGER
     //private static final Logger log = (Logger) LoggerFactory.getLogger(ChatServer.class);
 
     private final int port;
